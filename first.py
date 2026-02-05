@@ -1,5 +1,5 @@
 a = "hello motherfuckerss"
-b = "hell nawww brotherr"
+b = "hell nawww brotherrr"
 
 print(a)
 print(b)
